@@ -735,11 +735,9 @@ Figure 15: Dark Theme Dashboard
 
 ## Author
 
-## Built for EverNorth Round 2 Assessment
-
 * **Done By:** Nindali Rupu Chandu
 * **Project Repository:** GitHub Repository
-* **Submission Context:** Developed for the EverNorth Technical Assessment (Round 2)
+* **Submission Context:** Personal Interest
 * **Date:** July 2026
 * **License:** MIT License
 
